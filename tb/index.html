@@ -570,6 +570,9 @@
   .t15 .copy { position: absolute; left: 0; right: 0; bottom: 0; height: 72px; display: flex; align-items: center; justify-content: center; border-top: 1px solid rgba(255,255,255,.14); font-size: 14px; letter-spacing: .08em; color: #c9dce8; }
 
 /* tbc */ table th, table td, table th *, table td * { text-align: center !important; }
+  /* 「この症例を詳しく見る」は文字を枠の中央に置き、三角は右端に固定 */
+  .t12 .detail { justify-content: center; }
+  .t12 .detail i { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); }
 </style>
 <div class="tb">
 
