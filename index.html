@@ -1,47 +1,109 @@
 <!DOCTYPE html>
-<html lang="ja"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>武蔵境歯科ブライトクリニック インプラントサイト（デモ）</title>
-<script>
-(function(){
-  var q=location.search.match(/[?&]d=(pc|tb|sp)/);
-  var w=Math.min(screen.width||innerWidth, innerWidth);
-  var d=q?q[1]:(w<600?'sp':(w<1100?'tb':'pc'));
-  if(!/[?&]list/.test(location.search)) location.replace(d+'/index.html');
-})();
-</script>
+<title>インプラントサイト デモ｜武蔵境歯科ブライトクリニック</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap">
 <style>
-body{margin:0;font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;color:#0b2f45;background:#edf5f8;line-height:1.7}
-main{max-width:860px;margin:0 auto;padding:40px 20px}
-h1{font-size:22px;margin:0 0 6px}p{margin:0 0 24px;color:#4a6375;font-size:14px}
-table{width:100%;border-collapse:collapse;background:#fff}
-th,td{border:1px solid #cfe0e6;padding:10px 12px;text-align:center;font-size:15px}
-th{background:#046aa8;color:#fff}td:first-child{text-align:left}
-a{color:#046aa8}
+*{box-sizing:border-box}
+:root{
+  --bg:#edf5f8; --panel:#fff; --fg:#0b2f45; --muted:#4a6375; --brand:#046aa8; --line:#cfe0e6;
+  --shadow:rgba(11,47,69,.12);
+  --f-head:"Noto Serif JP","Yu Mincho",serif; --f-body:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
+}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--f-body);line-height:1.7}
+.bar{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1480px;margin:0 auto;padding:12px max(16px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px}
+.ttl{flex:1 1 300px;min-width:0}
+.eyebrow{font-size:11px;letter-spacing:.14em;color:var(--brand);font-weight:700}
+h1{margin:0;font-family:var(--f-head);font-weight:600;font-size:clamp(16px,2.2vw,20px);line-height:1.4;text-wrap:balance}
+.page-sel{appearance:none;font:inherit;font-size:14px;font-weight:500;color:var(--fg);background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23046aa8' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;border:0;padding:9px 36px 9px 14px;cursor:pointer;max-width:100%}
+.page-sel:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.tabs{display:flex;gap:4px;background:var(--bg);padding:4px}
+.tabs button{appearance:none;border:0;background:transparent;color:var(--fg);font:inherit;font-size:14px;font-weight:500;padding:8px 14px;cursor:pointer;white-space:nowrap}
+.tabs button small{color:var(--muted);font-size:11px;margin-left:4px}
+.tabs button[aria-selected="true"]{background:var(--brand);color:#fff}
+.tabs button[aria-selected="true"] small{color:inherit;opacity:.8}
+.tabs button:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.wrap{max-width:1480px;margin:0 auto;padding:20px max(16px,env(safe-area-inset-left,0px)) 48px}
+.note{margin:0 auto 16px;font-size:13px;color:var(--muted);text-align:center}
+.stage{margin:0 auto;background:#fff;box-shadow:0 6px 30px var(--shadow);max-width:100%;position:relative;overflow:hidden}
+.stage iframe{position:absolute;top:0;left:0;border:0;transform-origin:0 0;display:block;background:#fff}
 </style>
-</head><body><main>
-<h1>武蔵境歯科ブライトクリニック インプラントサイト（デモ）</h1>
-<p>画面の幅に合わせて、PC・タブレット・スマホ版のトップページを自動で開きます。下の一覧から、各ページを端末ごとに開くこともできます。</p>
-<table>
-<tr><th>ページ</th><th>PC</th><th>タブレット</th><th>スマホ</th></tr>
-<tr><td>トップページ</td><td><a href="pc/index.html">開く</a></td><td><a href="tb/index.html">開く</a></td><td><a href="sp/index.html">開く</a></td></tr>
-<tr><td>ドクター紹介</td><td><a href="pc/doctor.html">開く</a></td><td><a href="tb/doctor.html">開く</a></td><td><a href="sp/doctor.html">開く</a></td></tr>
-<tr><td>医院情報・アクセス</td><td><a href="pc/access.html">開く</a></td><td><a href="tb/access.html">開く</a></td><td><a href="sp/access.html">開く</a></td></tr>
-<tr><td>費用・支払い方法</td><td><a href="pc/cost.html">開く</a></td><td>－</td><td>－</td></tr>
-<tr><td>入れ歯・ブリッジとの比較</td><td><a href="pc/compare.html">開く</a></td><td><a href="tb/compare.html">開く</a></td><td><a href="sp/compare.html">開く</a></td></tr>
-<tr><td>リスク・デメリット</td><td><a href="pc/risk.html">開く</a></td><td><a href="tb/risk.html">開く</a></td><td><a href="sp/risk.html">開く</a></td></tr>
-<tr><td>骨造成・難症例</td><td><a href="pc/bone.html">開く</a></td><td><a href="tb/bone.html">開く</a></td><td><a href="sp/bone.html">開く</a></td></tr>
-<tr><td>無料相談のご案内</td><td><a href="pc/counsel.html">開く</a></td><td><a href="tb/counsel.html">開く</a></td><td><a href="sp/counsel.html">開く</a></td></tr>
-<tr><td>症例紹介</td><td><a href="pc/case.html">開く</a></td><td><a href="tb/case.html">開く</a></td><td><a href="sp/case.html">開く</a></td></tr>
-<tr><td>症例詳細1</td><td><a href="pc/case-01.html">開く</a></td><td><a href="tb/case-01.html">開く</a></td><td><a href="sp/case-01.html">開く</a></td></tr>
-<tr><td>症例詳細2</td><td><a href="pc/case-02.html">開く</a></td><td><a href="tb/case-02.html">開く</a></td><td><a href="sp/case-02.html">開く</a></td></tr>
-<tr><td>痛み・腫れ</td><td><a href="pc/pain.html">開く</a></td><td><a href="tb/pain.html">開く</a></td><td><a href="sp/pain.html">開く</a></td></tr>
-<tr><td>治療の流れ・期間</td><td><a href="pc/flow.html">開く</a></td><td><a href="tb/flow.html">開く</a></td><td><a href="sp/flow.html">開く</a></td></tr>
-<tr><td>寿命・保証・メンテナンス</td><td><a href="pc/life.html">開く</a></td><td><a href="tb/life.html">開く</a></td><td><a href="sp/life.html">開く</a></td></tr>
-<tr><td>オーバーデンチャー</td><td><a href="pc/overdenture.html">開く</a></td><td><a href="tb/overdenture.html">開く</a></td><td><a href="sp/overdenture.html">開く</a></td></tr>
-<tr><td>前歯のインプラント</td><td><a href="pc/front.html">開く</a></td><td><a href="tb/front.html">開く</a></td><td><a href="sp/front.html">開く</a></td></tr>
-<tr><td>ジルコニアインプラント</td><td><a href="pc/zirconia.html">開く</a></td><td><a href="tb/zirconia.html">開く</a></td><td><a href="sp/zirconia.html">開く</a></td></tr>
-<tr><td>よくあるご質問</td><td><a href="pc/faq.html">開く</a></td><td><a href="tb/faq.html">開く</a></td><td><a href="sp/faq.html">開く</a></td></tr>
-</table>
-</main></body></html>
+</head>
+<body>
+<header class="bar">
+  <div class="bar-in">
+    <div class="ttl">
+      <div class="eyebrow">DEMO SITE ／ 確認用</div>
+      <h1>武蔵境歯科ブライトクリニック インプラントサイト</h1>
+    </div>
+    <select class="page-sel" id="page" aria-label="表示するページ"></select>
+    <div class="tabs" role="tablist" aria-label="表示する端末">
+      <button role="tab" data-v="pc" aria-selected="true">PC<small>1440px</small></button>
+      <button role="tab" data-v="tb" aria-selected="false">タブレット<small>768px</small></button>
+      <button role="tab" data-v="sp" aria-selected="false">スマホ<small>390px</small></button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <p class="note" id="note"></p>
+  <div class="stage" id="stage"></div>
+</main>
+<script>
+const W={pc:1440,tb:768,sp:390};
+const PAGES=[
+ ["index","トップページ"],["doctor","ドクター紹介"],["access","医院情報・アクセス"],["cost","費用・支払い方法"],
+ ["compare","入れ歯・ブリッジとの比較"],["risk","リスク・デメリット"],["bone","骨造成・難症例"],["counsel","無料相談のご案内"],
+ ["case","症例紹介"],["case-01","症例詳細1"],["case-02","症例詳細2"],["pain","痛み・腫れ"],["flow","治療の流れ・期間"],
+ ["life","寿命・保証・メンテナンス"],["overdenture","オーバーデンチャー"],["front","前歯のインプラント"],
+ ["zirconia","ジルコニアインプラント"],["faq","よくあるご質問"]
+];
+const PC_ONLY={cost:1};
+const sel=document.getElementById('page'),stage=document.getElementById('stage'),note=document.getElementById('note');
+PAGES.forEach(p=>{const o=document.createElement('option');o.value=p[0];o.textContent=p[1];sel.appendChild(o)});
+let dev=null,page=null,frame=null,h=2000,fb=false;
+function fit(){
+  if(!frame)return;
+  const w=W[fb?'pc':dev],cs=getComputedStyle(stage.parentElement);
+  const avail=stage.parentElement.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);
+  const s=Math.min(1,avail/w);
+  stage.style.width=(w*s)+'px';stage.style.height=(h*s)+'px';
+  frame.style.width=w+'px';frame.style.height=h+'px';frame.style.transform='scale('+s+')';
+  note.textContent=(fb?'このページはPC版のみのため、PC版を表示しています。':'')+(s<1?'画面幅に合わせて縮小表示しています（実寸の約'+Math.round(s*100)+'%）。':'実寸で表示しています。');
+}
+function setHash(){const v='#'+dev+'/'+page;if(location.hash!==v)history.replaceState(null,'',v)}
+function show(d,p){
+  if(!W[d])d=(innerWidth<600?'sp':innerWidth<1100?'tb':'pc');
+  if(!PAGES.some(x=>x[0]===p))p='index';
+  dev=d;page=p;fb=!!(PC_ONLY[p]&&d!=='pc');
+  document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===d));
+  sel.value=p;setHash();
+  stage.innerHTML='';h=2000;
+  frame=document.createElement('iframe');frame.title=p;frame.setAttribute('scrolling','no');
+  frame.src=(fb?'pc':d)+'/'+p+'.html';
+  frame.addEventListener('load',onLoad);
+  stage.appendChild(frame);fit();
+}
+function onLoad(){
+  try{
+    const doc=frame.contentDocument,m=frame.contentWindow.location.pathname.match(/\/(pc|tb|sp)\/([\w-]+)\.html$/);
+    if(m){page=m[2];fb=!!(PC_ONLY[page]&&dev!=='pc');sel.value=page;setHash();}
+    doc.documentElement.style.zoom=1;
+    const ht=doc.documentElement.scrollHeight;if(ht>100){h=ht;}
+    fit();
+    // ページ内リンクで移動したら、表示ページの先頭へ戻す
+    if(frame.dataset.loaded)scrollTo(0,0);
+    frame.dataset.loaded=1;
+  }catch(e){}
+}
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.v,page)));
+sel.addEventListener('change',()=>show(dev,sel.value));
+addEventListener('resize',fit);
+addEventListener('hashchange',()=>{const m=location.hash.slice(1).split('/');if(m[0]!==dev||m[1]!==page)show(m[0],m[1])});
+(function(){const m=location.hash.slice(1).split('/');show(m[0],m[1]||'index')})();
+</script>
+</body>
+</html>
