@@ -89,7 +89,7 @@
   .gt .cond { font-size: 16px; letter-spacing: .02em; line-height: 1.6; color: rgba(255,255,255,.92); padding-left: 22px; border-left: 1px solid rgba(255,255,255,.4); }
   /* ===== 保証の帯の下のグローバルメニュー（GlobalNav） ===== */
   .gn { position: relative; z-index: 11; width: 1440px; height: 112px; background: transparent; font-family: var(--font-sans, "Noto Sans JP", sans-serif); }
-  .gn ul { position: absolute; left: 72px; right: 72px; top: 0; height: 72px; margin: 0; padding: 0; list-style: none; display: flex; background: #fff; border-top: 1px solid var(--line, #cfe0e6); border-bottom: 1px solid var(--line, #cfe0e6); }
+  .gn ul { position: absolute; left: 0; right: 0; top: 0; height: 72px; margin: 0; padding: 0; list-style: none; display: flex; background: #fff; border-top: 1px solid var(--line, #cfe0e6); border-bottom: 1px solid var(--line, #cfe0e6); }
   .gn li { flex: 1 1 0; display: flex; }
   .gn li + li { border-left: 1px solid var(--line, #cfe0e6); }
   .gn a { flex: 1; display: flex; align-items: center; justify-content: center; color: var(--ink-900, #0b2f45); font-size: 18px; font-weight: 500; letter-spacing: .06em; text-decoration: none; white-space: nowrap; }
@@ -616,6 +616,9 @@
   /* コピーライト */
   .a10 .copy { position: absolute; left: 0; right: 0; bottom: 0; height: 84px; display: flex; align-items: center; justify-content: center; border-top: 1px solid rgba(255,255,255,.14); font-size: 16px; letter-spacing: .1em; color: #c9dce8; }
 /* tbc */ table th, table td, table th *, table td * { text-align: center !important; }
+  /* 「この症例を詳しく見る」は文字を枠の中央に置き、三角は右端に固定 */
+  .a7 .detail { justify-content: center; }
+  .a7 .detail i { position: absolute; right: 24px; top: 50%; transform: translateY(-50%); }
 </style>
 
 <div class="page">
