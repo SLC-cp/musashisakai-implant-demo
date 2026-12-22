@@ -273,8 +273,7 @@
   .t8 .pic { height: 168px; background-size: cover; background-repeat: no-repeat; }
   .t8 .p-op { background-image: url(../img/operoom.png); background-position: 55% 45%; }
   .t8 .p-ct { background-image: url(../img/ct.png); background-position: 50% 50%; }
-  /* サージカルガイドの写真は医院から支給予定。それまでの仮枠 */
-  .t8 .p-sg { display: grid; place-items: center; border: 1px dashed #9cc3d8; background: #f7fbfd; color: #6b8797; font-size: 14px; letter-spacing: .02em; text-align: center; line-height: 1.7; }
+  .t8 .p-sg { background-image: url(../img/top-guide.png); background-position: 50% 55%; }
   .t8 .card .lab { margin: 18px auto 0; width: 90%; height: 36px; display: flex; align-items: center; justify-content: center;
          background: linear-gradient(90deg, rgba(4,106,168,0) 0%, var(--ocean-700, #046aa8) 22%, var(--ocean-700, #046aa8) 78%, rgba(4,106,168,0) 100%);
          font-family: var(--font-numeral, "Cormorant Garamond", serif); font-size: 20px; font-weight: 500; letter-spacing: .06em; color: #fff; }
@@ -801,7 +800,7 @@
       <p>顎の骨の厚みや神経・血管の位置を、立体的に確認できる装置です。</p>
     </div>
     <div class="card">
-      <div class="pic p-sg">サージカルガイドの写真<br>（医院から支給後に<br>差し替え）</div>
+      <div class="pic p-sg" role="img" aria-label="下顎の模型に装着したサージカルガイド（透明の手術用器具）"></div>
       <p class="lab">Surgical Guide</p>
       <h3>サージカルガイド</h3>
       <p>CTの情報から作る手術用の器具で、埋入の位置や角度の目安になります。症例に応じて使用します。</p>
