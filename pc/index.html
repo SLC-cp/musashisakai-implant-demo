@@ -88,12 +88,15 @@
   .gt .main b { font-weight: 600; }
   .gt .cond { font-size: 16px; letter-spacing: .02em; line-height: 1.6; color: rgba(255,255,255,.92); padding-left: 22px; border-left: 1px solid rgba(255,255,255,.4); }
   /* ===== 保証の帯の下のグローバルメニュー（GlobalNav） ===== */
-  .gn { position: relative; z-index: 11; width: 1440px; height: 112px; background: transparent; font-family: var(--font-sans, "Noto Sans JP", sans-serif); }
-  .gn ul { position: absolute; left: 0; right: 0; top: 0; height: 72px; margin: 0; padding: 0; list-style: none; display: flex; background: #fff; border-top: 1px solid var(--line, #cfe0e6); border-bottom: 1px solid var(--line, #cfe0e6); }
-  .gn li { flex: 1 1 0; display: flex; }
-  .gn li + li { border-left: 1px solid var(--line, #cfe0e6); }
-  .gn a { flex: 1; display: flex; align-items: center; justify-content: center; color: var(--ink-900, #0b2f45); font-size: 18px; font-weight: 500; letter-spacing: .06em; text-decoration: none; white-space: nowrap; }
-  .gn a:hover { color: var(--ocean-700, #046aa8); background: var(--mist-50, #edf5f8); }
+  /* 濃紺の帯を横幅いっぱいに敷き、項目を中央にまとめて、上下を少し空けた細い縦線で区切る */
+  .gn { position: relative; z-index: 11; width: 1440px; height: 124px; background: transparent; font-family: var(--font-sans, "Noto Sans JP", sans-serif); }
+  .gn ul { position: absolute; left: 0; right: 0; top: 0; height: 84px; margin: 0; padding: 0; list-style: none; display: flex; justify-content: center; background: var(--ink-900, #0b2f45); }
+  .gn li { position: relative; display: flex; }
+  .gn li::before, .gn li:last-child::after { content: ""; position: absolute; top: 18px; bottom: 18px; width: 1px; background: rgba(255,255,255,.55); }
+  .gn li::before { left: 0; }
+  .gn li:last-child::after { right: 0; }
+  .gn a { display: flex; align-items: center; padding: 0 32px; color: #fff; font-size: 18px; font-weight: 500; letter-spacing: .06em; text-decoration: none; white-space: nowrap; }
+  .gn a:hover { color: var(--ocean-200, #a9d3ec); }
   /* ===== お悩みブロック（Worries4） ===== */
   .wr { position: relative; width: 1440px; height: 1250px; overflow: hidden; color: var(--ink-900, #0b2f45); font-family: var(--font-sans, "Noto Sans JP", sans-serif);
          background: linear-gradient(180deg, var(--mist-50, #edf5f8) 0%, #f6fafb 100%); }
