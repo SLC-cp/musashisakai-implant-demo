@@ -87,6 +87,13 @@
   .gt .main { flex: none; font-family: var(--font-serif, serif); font-size: 36px; font-weight: 600; letter-spacing: .05em; white-space: nowrap; }
   .gt .main b { font-weight: 600; }
   .gt .cond { font-size: 16px; letter-spacing: .02em; line-height: 1.6; color: rgba(255,255,255,.92); padding-left: 22px; border-left: 1px solid rgba(255,255,255,.4); }
+  /* ===== 保証の帯の下のグローバルメニュー（GlobalNav） ===== */
+  .gn { position: relative; z-index: 11; width: 1440px; height: 112px; background: transparent; font-family: var(--font-sans, "Noto Sans JP", sans-serif); }
+  .gn ul { position: absolute; left: 72px; right: 72px; top: 0; height: 72px; margin: 0; padding: 0; list-style: none; display: flex; background: #fff; border-top: 1px solid var(--line, #cfe0e6); border-bottom: 1px solid var(--line, #cfe0e6); }
+  .gn li { flex: 1 1 0; display: flex; }
+  .gn li + li { border-left: 1px solid var(--line, #cfe0e6); }
+  .gn a { flex: 1; display: flex; align-items: center; justify-content: center; color: var(--ink-900, #0b2f45); font-size: 18px; font-weight: 500; letter-spacing: .06em; text-decoration: none; white-space: nowrap; }
+  .gn a:hover { color: var(--ocean-700, #046aa8); background: var(--mist-50, #edf5f8); }
   /* ===== お悩みブロック（Worries4） ===== */
   .wr { position: relative; width: 1440px; height: 1250px; overflow: hidden; color: var(--ink-900, #0b2f45); font-family: var(--font-sans, "Noto Sans JP", sans-serif);
          background: linear-gradient(180deg, var(--mist-50, #edf5f8) 0%, #f6fafb 100%); }
@@ -673,6 +680,18 @@
     <p class="cond">上部構造（かぶせ物）の装着時から開始。<br>定期的なメンテナンスの受診が条件です。</p>
   </div>
 </section>
+
+<nav class="gn" aria-label="グローバルメニュー">
+  <ul>
+    <li><a href="flow.html">治療の流れ</a></li>
+    <li><a href="cost.html">費用・お支払い</a></li>
+    <li><a href="case.html">症例紹介</a></li>
+    <li><a href="doctor.html">ドクター紹介</a></li>
+    <li><a href="risk.html">リスク・副作用</a></li>
+    <li><a href="faq.html">よくあるご質問</a></li>
+    <li><a href="access.html">医院情報・アクセス</a></li>
+  </ul>
+</nav>
 
 <section class="wr">
   <div class="photos"><div class="pt-l"></div><div class="pt-r"></div></div>
