@@ -185,6 +185,16 @@
   .dp .ft .cols li.s a::before { content: "- "; }
   .dp .ft .copy { position: absolute; left: 0; right: 0; bottom: 0; height: 84px; display: flex; align-items: center; justify-content: center; border-top: 1px solid rgba(255,255,255,.14); font-size: 16px; letter-spacing: .1em; color: #c9dce8; }
 /* tbc */ table th, table td, table th *, table td * { text-align: center !important; }
+
+  /* ===== グローバルメニュー（トップPCと同じ濃紺の帯。ヘッダーの直下） ===== */
+  .dp .gn { width: 1440px; height: 84px; background: var(--ink-900, #0b2f45); font-family: var(--font-sans, "Noto Sans JP", sans-serif); }
+  .dp .gn ul { height: 84px; margin: 0; padding: 0; list-style: none; display: flex; justify-content: center; }
+  .dp .gn li { position: relative; display: flex; }
+  .dp .gn li::before, .dp .gn li:last-child::after { content: ""; position: absolute; top: 18px; bottom: 18px; width: 1px; background: rgba(255,255,255,.55); }
+  .dp .gn li::before { left: 0; }
+  .dp .gn li:last-child::after { right: 0; }
+  .dp .gn a { display: flex; align-items: center; padding: 0 32px; color: #fff; font-size: 18px; font-weight: 500; letter-spacing: .06em; text-decoration: none; white-space: nowrap; }
+  .dp .gn a:hover, .dp .gn a[aria-current] { color: var(--aqua-300, #7fd6e3); }
 </style>
 
 <div class="dp">
@@ -202,6 +212,17 @@
       <div class="hb hb-t"><small>☎ ご予約・お問い合わせ</small><b>0422-27-8102</b></div>
     </div>
   </header>
+  <nav class="gn" aria-label="グローバルメニュー">
+    <ul>
+      <li><a href="flow.html">治療の流れ</a></li>
+      <li><a href="cost.html">費用・お支払い</a></li>
+      <li><a href="case.html">症例紹介</a></li>
+      <li><a href="doctor.html">ドクター紹介</a></li>
+      <li><a href="risk.html">リスク・副作用</a></li>
+      <li><a href="faq.html">よくあるご質問</a></li>
+      <li><a href="access.html">医院情報・アクセス</a></li>
+    </ul>
+  </nav>
 
   <section class="pt">
     <div class="txt">
