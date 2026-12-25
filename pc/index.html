@@ -666,6 +666,24 @@
   .so .ph3 { background-image: url(../img/top-so-bite2.webp); background-position: 45% 50%; }
   .so .ph.tmp { display: flex; align-items: center; justify-content: center; background: #f6fafc; border: 2px dashed #9cc3d8; border-top: 0; text-align: center; font-size: 16px; line-height: 1.6; color: #6a8798; }
   .a6 { background: linear-gradient(180deg, #e6f1f7 0, #d9eaf3 100%); }
+
+  /* 詳しく見るリンク（治療の流れと同じ形式に統一） */
+  .dl { display: flex; width: max-content; align-items: center; gap: 14px; font-family: var(--font-serif, "Noto Serif JP", serif); font-size: 24px; letter-spacing: .1em; color: var(--ocean-700, #046aa8); text-decoration: none; padding-bottom: 6px; border-bottom: 1px solid var(--ocean-700, #046aa8); white-space: nowrap; }
+  .dl i { flex: none; width: 26px; height: 26px; background: var(--ocean-700, #046aa8); position: relative; }
+  .dl i::after { content: ""; position: absolute; left: 7px; top: 8px; width: 8px; height: 8px; border-top: 2px solid #fff; border-right: 2px solid #fff; transform: rotate(45deg); }
+  .dl.w { color: #fff; border-bottom-color: rgba(255,255,255,.8); }
+  .dl.w i { background: #fff; }
+  .dl.w i::after { border-color: #06223a; }
+  .dl.abs { position: absolute; left: 50%; transform: translateX(-50%); }
+
+  .a6 .more { display: none; } .a6 .dl { top: 900px; }
+  .so .dl { margin: 56px auto 0; }
+  .a8 .dl { margin: 56px auto 0; }
+  .cs .dl { top: 1274px; } .cs .cv { top: 1372px; } .cs .legal { top: 1522px; } .cs { height: 1637px; }
+  .a1 .dl { top: 1592px; } .a1 { height: 1714px; }
+  .a4 .dl { top: 2498px; } .a4 { height: 2620px; }
+  .a7 .dl { top: 1656px; } .a7 { height: 1778px; }
+  .a9 .dl { top: 1469px; } .a9 { height: 1591px; }
 </style>
 
 <div class="page">
@@ -824,6 +842,7 @@
     </div>
   </div>
 
+  <a class="dl w abs" href="cost.html">費用・支払い方法を詳しく見る<i></i></a>
   <div class="cv">
     <p>初回のご相談は<b>無料</b>です</p>
     <a class="cta" href="counsel.html">無料相談を予約する</a>
@@ -860,6 +879,7 @@
   </table>
 
   <p class="note">※治療期間は目安です。骨やお口の状態、治療内容により異なります。<br>※どの治療が合うかは、検査のうえでご説明します。インプラント治療は外科手術を伴うため、腫れ・痛みなどが生じることがあります。</p>
+  <a class="dl abs" href="compare.html">治療法の比較を詳しく見る<i></i></a>
 </section>
 
 <section class="a2">
@@ -987,7 +1007,7 @@
     </div>
   </div>
 
-  <a class="more" href="doctor.html">ドクター紹介を見る<i></i></a>
+  <a class="dl w abs" href="doctor.html">ドクター紹介を詳しく見る<i></i></a>
 </section>
 
 <section class="so">
@@ -1002,7 +1022,7 @@
       <li><div class="ph ph3"></div><p class="n">03</p><h3>噛み合わせも確認</h3><p class="tx">噛み合う歯が伸びる「挺出」が<br>ある場合は、すき間を整える<br>治療もあわせてご説明します。</p></li>
   </ul>
   <p class="note">※骨の量や全身の状態によっては、骨造成をしてもインプラントが難しいことがあります。その場合は、ブリッジや入れ歯などほかの方法をご提案します。</p>
-  <a class="more" href="bone.html">骨造成・難症例を詳しく見る<i></i></a>
+  <a class="dl" href="bone.html">骨造成・難症例を詳しく見る<i></i></a>
 </section>
 
 <section class="a6">
@@ -1051,7 +1071,7 @@
     </li>
   </ol>
 
-  <a class="more" href="flow.html">治療の流れを詳しく見る<i></i></a>
+  <a class="dl abs" href="flow.html">治療の流れを詳しく見る<i></i></a>
 </section>
 
 <section class="a7">
@@ -1107,7 +1127,7 @@
   </div>
 
   <p class="free">※掲載している症例は、すべて自由診療（公的医療保険の対象外）です。治療の結果には個人差があります。</p>
-  <a class="main" href="case.html">症例集を見る<i></i></a>
+  <a class="dl w abs" href="case.html">症例集を詳しく見る<i></i></a>
 </section>
 
 <script>
@@ -1148,7 +1168,7 @@
     </details>
   </div>
 
-  <a class="more" href="faq.html">その他の質問を見る<i></i></a>
+  <a class="dl" href="faq.html">よくあるご質問を詳しく見る<i></i></a>
 </section>
 
 <!-- FAQ構造化データ（画面の質問・回答と同じ文面にする） -->
@@ -1216,6 +1236,7 @@
     </table>
     <p class="hnote">● 診療日　<b>月・水・木・金は21時まで</b>、火曜は17時30分まで、<br>土曜は17時30分まで、日曜は13時30分まで診療しています。</p>
   </div>
+  <a class="dl abs" href="access.html">医院情報・アクセスを詳しく見る<i></i></a>
 </section>
 
 <!-- 医院情報の構造化データ（画面の内容と同じにする） -->
