@@ -594,6 +594,21 @@
   .t1 .catch .kw { position: absolute; left: 0; right: 0; top: -40px; text-align: center; font-family: var(--font-sans, sans-serif); font-size: 20px; font-weight: 500; letter-spacing: .14em; padding-left: .14em; color: var(--ocean-700, #046aa8); }
   /* 2026-12-25 FAQを開いてもボタンと重ならないよう流し込み */
   .t13 { height: auto; padding-bottom: 72px; }
+  /* 2026-12-25 他院で「骨が少ない」と言われた方へ（13タブ No.3・D9） */
+  .so { position: relative; width: 768px; padding: 80px 0 88px; color: var(--ink-900, #0b2f45); font-family: var(--font-sans, "Noto Sans JP", sans-serif); background: #fff; }
+  .so .head { text-align: center; }
+  .so .head .en { font-family: var(--font-numeral, "Cormorant Garamond", serif); font-size: 22px; letter-spacing: .3em; padding-left: .3em; color: var(--tropical-500, #018cb7); }
+  .so .head h2 { margin-top: 8px; font-family: var(--font-serif, "Noto Serif JP", serif); font-size: 36px; font-weight: 500; line-height: 1.5; letter-spacing: .1em; padding-left: .1em; }
+  .so .head .lead { margin-top: 22px; font-size: 18px; line-height: 1.9; letter-spacing: .04em; color: var(--ink-600, #3f5a6b); }
+  .so .pts { margin: 44px 40px 0; display: grid; gap: 18px; list-style: none; padding: 0; }
+  .so .pts li { display: grid; grid-template-columns: 70px 1fr; column-gap: 18px; align-items: baseline; padding: 26px 30px 28px; background: var(--mist-50, #edf5f8); border-left: 4px solid var(--ocean-700, #046aa8); }
+  .so .pts .n { grid-row: 1 / 3; font-family: var(--font-numeral, "Cormorant Garamond", serif); font-size: 40px; font-weight: 500; line-height: 1; color: var(--ocean-700, #046aa8); font-variant-numeric: lining-nums; font-feature-settings: "lnum"; }
+  .so .pts h3 { font-family: var(--font-serif, "Noto Serif JP", serif); font-size: 22px; font-weight: 600; letter-spacing: .06em; color: var(--ocean-700, #046aa8); }
+  .so .pts .tx { margin-top: 10px; font-size: 16px; line-height: 1.8; color: #2f4757; }
+  .so .note { margin: 24px 40px 0; font-size: 14px; line-height: 1.8; color: var(--ink-600, #4a6375); }
+  .so .more { margin: 40px auto 0; width: max-content; display: flex; align-items: center; gap: 12px; font-family: var(--font-serif, "Noto Serif JP", serif); font-size: 20px; letter-spacing: .1em; color: var(--ocean-700, #046aa8); text-decoration: none; padding-bottom: 6px; border-bottom: 1px solid var(--ocean-700, #046aa8); }
+  .so .more i { width: 24px; height: 24px; background: var(--ocean-700, #046aa8); position: relative; }
+  .so .more i::after { content: ""; position: absolute; left: 6px; top: 8px; width: 7px; height: 7px; border-top: 2px solid #fff; border-right: 2px solid #fff; transform: rotate(45deg); }
 </style>
 <div class="tb">
 
@@ -886,6 +901,21 @@
 
     <div class="morewrap"><a class="more" href="doctor.html">ドクター紹介を見る<i></i></a></div>
   </div>
+</section>
+
+<section class="so">
+  <div class="head">
+    <p class="en">SECOND OPINION</p>
+    <h2>他院で「骨が少ない」と<br>言われた方へ</h2>
+    <p class="lead">ほかの歯科医院で骨が少ないと言われた方も、<br>インプラントができる場合があります。<br>まずCTで骨の状態を確認し、<br>ほかの治療法も含めてご説明します。</p>
+  </div>
+  <ul class="pts">
+      <li><p class="n">01</p><h3>CTで骨を立体的に確認</h3><p class="tx">骨の高さと厚み、神経や血管の位置を歯科用CTで確認し、<br>インプラントができるかを判断します。</p></li>
+      <li><p class="n">02</p><h3>骨を補う方法も検討</h3><p class="tx">骨が足りない場合でも、骨造成を組み合わせることで、<br>治療できる場合があります。</p></li>
+      <li><p class="n">03</p><h3>噛み合わせも確認</h3><p class="tx">噛み合う歯が伸びてくる「挺出」がある場合は、<br>すき間を整える治療もあわせてご説明します。</p></li>
+  </ul>
+  <p class="note">※骨の量や全身の状態によっては、骨造成をしてもインプラントが難しいことがあります。<br>その場合は、ブリッジや入れ歯などほかの方法をご提案します。</p>
+  <a class="more" href="bone.html">骨造成・難症例を詳しく見る<i></i></a>
 </section>
 
 <section class="t11">
