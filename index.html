@@ -61,7 +61,7 @@ const PAGES=[
  ["life","寿命・保証・メンテナンス"],["overdenture","オーバーデンチャー"],["front","前歯のインプラント"],
  ["zirconia","ジルコニアインプラント"],["faq","よくあるご質問"]
 ];
-const PC_ONLY={cost:1};
+const PC_ONLY={};
 const sel=document.getElementById('page'),stage=document.getElementById('stage'),note=document.getElementById('note');
 PAGES.forEach(p=>{const o=document.createElement('option');o.value=p[0];o.textContent=p[1];sel.appendChild(o)});
 let dev=null,page=null,frame=null,h=2000,fb=false;
