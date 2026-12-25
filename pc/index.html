@@ -621,6 +621,22 @@
   /* 「この症例を詳しく見る」は文字を枠の中央に置き、三角は右端に固定 */
   .a7 .detail { justify-content: center; }
   .a7 .detail i { position: absolute; right: 24px; top: 50%; transform: translateY(-50%); }
+
+  /* 2026-12-25 総額363,000円の1枚パネル（D7） */
+  .cs .prices.one { grid-template-columns: 1fr; }
+  .cs .prices.one .panel { padding: 40px 50px 30px; }
+  .cs .prices.one .panel .body { grid-template-columns: 230px 400px minmax(0, 1fr); gap: 44px; }
+  .cs .prices.one .panel .price .num { font-size: 76px; }
+  .cs .prices.one .panel .price .num .u { font-size: 24px; }
+  .cs .prices.one .panel .price .num .u small { font-size: 15px; }
+  .cs .panel .price .inc { margin-top: 10px; font-size: 18px; letter-spacing: .06em; color: var(--ink-600, #4a6375); }
+  .cs .bd { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; justify-content: center; }
+  .cs .bd li { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 4px; border-bottom: 1px solid #b9d6e6; }
+  .cs .bd li:first-child { border-top: 1px solid #b9d6e6; }
+  .cs .bd span { font-family: var(--font-serif, serif); font-size: 25px; letter-spacing: .06em; line-height: 1.4; }
+  .cs .bd span small { display: block; margin-top: 2px; font-family: var(--font-sans, sans-serif); font-size: 16px; letter-spacing: .02em; color: var(--ink-600, #4a6375); }
+  .cs .bd b { white-space: nowrap; font-family: var(--font-numeral, serif); font-size: 40px; font-weight: 500; color: var(--ocean-700, #046aa8); }
+  .cs .bd b i { font-style: normal; font-family: var(--font-serif, serif); font-size: 19px; margin-left: 4px; }
 </style>
 
 <div class="page">
@@ -655,7 +671,7 @@
     <p class="sub"><b>1,000</b>本以上の実績</p>
     <p class="rec">次の方にお勧め</p>
     <ul class="chk">
-      <li><a href="doctor.html">インプラント専門医に診てほしい方</a></li>
+      <li><a href="#">実績のある歯科医師に診てほしい方</a></li>
       <li><a href="compare.html">入れ歯・ブリッジが合わずお悩みの方</a></li>
     </ul>
     <img class="cimg" src="../img/teeth.png" alt="">
@@ -750,36 +766,32 @@
 
   
 
-  <div class="prices">
+  <div class="prices one">
     <div class="panel">
       <div class="body">
-        <div><h3>チタン<small>インプラント</small></h3><div class="pic pic-ti"></div></div>
+        <div><h3>インプラント<small>1本の総額</small></h3><div class="pic pic-ti"></div></div>
         <div class="price">
-          <p class="per">1本あたり</p>
-          <p class="num">341,000<span class="t">〜</span><br>385,000<span class="u"><small>（税込）</small>円</span></p>
-        </div>
+            <p class="per">1本あたり</p>
+            <p class="num">363,000<span class="u"><small>（税込）</small>円</span></p>
+            <p class="inc">CT画像検査代を含みます</p>
+          </div>
+        <ul class="bd">
+          <li><span>インプラント体<small>CT画像検査代を含む</small></span><b>220,000<i>円</i></b></li>
+          <li><span>アバットメント<small>被せ物をつなぐ部品</small></span><b>33,000<i>円</i></b></li>
+          <li><span>被せ物（上部構造）<small>歯として見える部分</small></span><b>110,000<i>円</i></b></li>
+        </ul>
       </div>
-      <p class="note">※上記はCT撮影・精密検査、診断・治療計画、インプラント体（埋入手術を含む）220,000円、被せ物（上部構造）121,000〜165,000円が含まれます。被せ物の金額は素材により異なります。</p>
-    </div>
-    <div class="panel">
-      <div class="body">
-        <div><h3>ジルコニア<small>インプラント</small></h3><div class="pic pic-zr"></div></div>
-        <div class="price">
-          <p class="per">1本あたり</p>
-          <p class="num">501,500<span class="t">〜</span><br>545,500<span class="u"><small>（税込）</small>円</span></p>
-        </div>
-      </div>
-      <p class="note">※上記はCT撮影・精密検査、診断・治療計画、金属を使わないインプラント体（埋入手術を含む）380,500円、被せ物（上部構造）121,000〜165,000円が含まれます。</p>
+      <p class="note">※インプラント体・アバットメント・被せ物の3つの合計です。金額はすべて税込です。</p>
     </div>
   </div>
 
   <div class="pay">
     <p class="ttl">お支払いに関して</p>
-    <p class="main">現金、クレジットカード、PayPayに対応。</p>
+    <p class="main">クレジットカード、PayPayに対応。</p>
     <ul class="brands"><li><img src="../img/brand-visa.png" alt="VISA" style="height:53px"></li><li><img src="../img/brand-mastercard.png" alt="Mastercard" style="height:67px"></li><li><img src="../img/brand-jcb.png" alt="JCB" style="height:66px"></li><li><img src="../img/brand-amex.png" alt="American Express" style="height:67px"></li><li><img src="../img/brand-paypay.png" alt="PayPay" style="height:50px"></li></ul>
     <div class="more">
       <div><h4>追加でかかる費用</h4><p>骨の量が足りない場合の骨造成や、抜歯が必要な場合は別途費用がかかります。必要かどうかと金額は、CT検査のあと治療前にご説明します。</p></div>
-      <div><h4>治療期間と通院回数の目安</h4><p>約2〜4か月・通院 約5回。骨の状態や治療内容により異なります。</p></div>
+      <div><h4>治療期間の目安</h4><p>数か月〜半年程度。骨と結合するまでの待機期間（2〜6か月ほど）を含み、骨の状態や治療内容により異なります。</p></div>
     </div>
   </div>
 
@@ -812,7 +824,7 @@
       <tr><th>噛み心地</th><td>自分の歯に近い感覚で<br>噛みやすい</td><td class="im">自分の歯に近い感覚で<br>噛みやすい</td><td>硬いものは<br>噛みにくいことがある</td></tr>
       <tr><th>まわりの歯<br>への影響</th><td>両隣の健康な歯を<br>削る必要がある</td><td class="im">まわりの歯を<br>削らずに治療できる</td><td>バネをかける歯に<br>負担がかかることがある</td></tr>
       <tr><th>外科手術</th><td>不要</td><td class="im">必要<br>（骨の状態により骨造成も）</td><td>不要</td></tr>
-      <tr><th>治療期間の<br>目安</th><td>約2週間〜1か月</td><td class="im">約2〜4か月</td><td>約1〜2か月</td></tr>
+      <tr><th>治療期間の<br>目安</th><td>約2週間〜1か月</td><td class="im">数か月〜<br>半年程度</td><td>約1〜2か月</td></tr>
       <tr><th>保険適用</th><td>保険診療・自費診療の<br>どちらもある</td><td class="im">自由診療<br>（保険適用外）</td><td>保険診療・自費診療の<br>どちらもある</td></tr>
       <tr><th>お手入れ</th><td>歯と歯ぐきのすき間の<br>清掃が必要</td><td class="im">定期的な<br>メンテナンスが必要</td><td>毎日取り外して<br>洗う必要がある</td></tr>
     </tbody>
@@ -896,14 +908,14 @@
   <div class="ray"></div>
   <p class="en">DOCTOR<br>PROFILE</p>
 
-  <h2 class="catch"><em>博士号</em>をもつ院長の<br><em class="zr">ジルコニアインプラント</em><br><span class="low">という選択肢</span></h2>
+  <h2 class="catch"><em>博士号</em>をもつ院長が<br><em class="zr">素材から考える</em><br><span class="low">インプラント</span></h2>
 
   <div class="name">
     <p class="role">武蔵境歯科ブライトクリニック 院長／博士（歯学）</p>
     <p class="jp"><b>長崎 信司</b><span>Shinji Nagasaki</span></p>
   </div>
 
-  <p class="msg">歯科材料学の研究で<em>博士号</em>を取得。チタンに加えて、<br>金属を使わない<em class="big">「ジルコニアインプラント」</em>も<br>お口の状態とご希望にあわせてご提案しています。</p>
+  <p class="msg">歯科材料学の研究で<em>博士号</em>を取得。素材ごとの特徴をふまえ、<br>お口の状態とご希望に合わせて<br>治療の方法をご提案しています。</p>
 
   <div class="lists">
     <div>
@@ -947,28 +959,6 @@
   </div>
 
   <a class="more" href="doctor.html">ドクター紹介を見る<i></i></a>
-</section>
-
-<section class="a5">
-  <div class="head">
-    <h2>ジルコニアインプラント</h2>
-    <p>もうひとつの選択肢</p>
-  </div>
-
-  <ul class="checks">
-    <li><i></i>金属を使わない素材</li>
-    <li><i></i>歯ぐきから金属の色が透けにくい</li>
-    <li><i></i>チタンと比較して選べる</li>
-  </ul>
-
-  <div class="card">
-    <div class="photo"></div>
-    <p class="ttl">ジルコニアインプラント</p>
-    <p class="catch">セラミックの一種「<em>ジルコニア</em>」でつくる<br>体に金属を入れない、<em>白い</em>インプラント</p>
-    <p class="desc">金属アレルギーが心配な方に向けた選択肢です。検査のうえで、チタンとどちらが合うかをご説明します。</p>
-    <a class="more" href="zirconia.html">詳しくはこちら<i></i></a>
-  </div>
-  <p class="fnote">※ジルコニアインプラントは1本501,500〜545,500円（税込・自由診療）です。金属アレルギーの改善などの効果を保証するものではありません。</p>
 </section>
 
 <section class="a6">
@@ -1098,15 +1088,15 @@
     </details>
     <details>
       <summary><span class="q">Q.</span><p>手術中や手術後の痛みが心配です。</p></summary>
-      <div class="ans"><span class="a">A.</span><p>手術は局所麻酔をしてから始めます。手術後に腫れや痛みが出ることがあるため、痛み止めをお出しし、経過を確認します。</p></div>
+      <div class="ans"><span class="a">A.</span><p>手術は局所麻酔で行います。表面麻酔をしてから注射をする流れで、虫歯治療と手順は同じです。手術後に腫れや痛みが出ることがあり、感じ方には個人差があります。</p></div>
     </details>
     <details>
       <summary><span class="q">Q.</span><p>治療期間はどのくらいかかりますか？</p></summary>
-      <div class="ans"><span class="a">A.</span><p>骨の状態や本数によって異なります。インプラントと骨がなじむまでの待機期間を含めて、数か月から1年ほどかかることがあります。検査のあとに、期間の目安をご説明します。</p></div>
+      <div class="ans"><span class="a">A.</span><p>数か月〜半年程度が目安です。インプラントと骨が結合するまでの待機期間（2〜6か月ほど）を含みます。骨造成を行う場合は、さらに長くなります。</p></div>
     </details>
     <details>
       <summary><span class="q">Q.</span><p>費用はどのくらいですか？分割払いはできますか？</p></summary>
-      <div class="ans"><span class="a">A.</span><p>インプラント1本あたり341,000〜385,000円（税込）です。自由診療のため、公的医療保険は使えません。デンタルローンなどの分割払いにも対応しています。</p></div>
+      <div class="ans"><span class="a">A.</span><p>インプラント1本の総額は363,000円（税込）で、CT画像検査代を含みます。自由診療のため、公的医療保険は使えません。お支払いには各種クレジットカードとPayPayをご利用いただけ、カード会社のサービスで分割払いにできる場合もあります。</p></div>
     </details>
     <details>
       <summary><span class="q">Q.</span><p>インプラントはどのくらい長持ちしますか？</p></summary>
@@ -1126,11 +1116,11 @@
     { "@type": "Question", "name": "他院で「骨が少ない」と言われましたが、インプラント治療はできますか？",
       "acceptedAnswer": { "@type": "Answer", "text": "骨の量や状態は、歯科用CTで立体的に確認します。骨が足りない場合でも、骨を補う処置（骨造成）を組み合わせることで治療できる場合があります。治療期間や費用が変わるため、検査のうえでご説明します。" } },
     { "@type": "Question", "name": "手術中や手術後の痛みが心配です。",
-      "acceptedAnswer": { "@type": "Answer", "text": "手術は局所麻酔をしてから始めます。手術後に腫れや痛みが出ることがあるため、痛み止めをお出しし、経過を確認します。" } },
+      "acceptedAnswer": { "@type": "Answer", "text": "手術は局所麻酔で行います。表面麻酔をしてから注射をする流れで、虫歯治療と手順は同じです。手術後に腫れや痛みが出ることがあり、感じ方には個人差があります。" } },
     { "@type": "Question", "name": "治療期間はどのくらいかかりますか？",
-      "acceptedAnswer": { "@type": "Answer", "text": "骨の状態や本数によって異なります。インプラントと骨がなじむまでの待機期間を含めて、数か月から1年ほどかかることがあります。検査のあとに、期間の目安をご説明します。" } },
+      "acceptedAnswer": { "@type": "Answer", "text": "数か月〜半年程度が目安です。インプラントと骨が結合するまでの待機期間（2〜6か月ほど）を含みます。骨造成を行う場合は、さらに長くなります。" } },
     { "@type": "Question", "name": "費用はどのくらいですか？分割払いはできますか？",
-      "acceptedAnswer": { "@type": "Answer", "text": "インプラント1本あたり341,000〜385,000円（税込）です。自由診療のため、公的医療保険は使えません。デンタルローンなどの分割払いにも対応しています。" } },
+      "acceptedAnswer": { "@type": "Answer", "text": "インプラント1本の総額は363,000円（税込）で、CT画像検査代を含みます。自由診療のため、公的医療保険は使えません。お支払いには各種クレジットカードとPayPayをご利用いただけ、カード会社のサービスで分割払いにできる場合もあります。" } },
     { "@type": "Question", "name": "インプラントはどのくらい長持ちしますか？",
       "acceptedAnswer": { "@type": "Answer", "text": "毎日の歯みがきと、定期的なメンテナンスの状態によって大きく変わります。長く使っていただくために、治療後も定期検診でお口の状態を確認します。" } }
   ]
