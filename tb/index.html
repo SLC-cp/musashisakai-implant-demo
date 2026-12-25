@@ -378,7 +378,7 @@
   .t10 .fnote { margin: 22px 24px 0; color: #fff; font-size: 15px; line-height: 1.75; letter-spacing: .02em; padding-left: 1em; text-indent: -1em; }
 
   /* ===== 11 TbFlow ===== */
-  .t11 { position: relative; width: 768px; height: 1160px; overflow: hidden; color: var(--ink-900, #0b2f45); font-family: var(--font-sans, "Noto Sans JP", sans-serif); background: linear-gradient(180deg, #fff 0, #e6f1f7 220px, #d9eaf3 100%); font-variant-numeric: lining-nums; font-feature-settings: "lnum"; }
+  .t11 { position: relative; width: 768px; height: 1160px; overflow: hidden; color: var(--ink-900, #0b2f45); font-family: var(--font-sans, "Noto Sans JP", sans-serif); background: linear-gradient(180deg, #e6f1f7 0, #d9eaf3 100%); font-variant-numeric: lining-nums; font-feature-settings: "lnum"; }
 
   /* 見出し */
   .t11 .head { padding: 72px 24px 0; text-align: center; }
@@ -609,6 +609,11 @@
   .so .more { margin: 40px auto 0; width: max-content; display: flex; align-items: center; gap: 12px; font-family: var(--font-serif, "Noto Serif JP", serif); font-size: 20px; letter-spacing: .1em; color: var(--ocean-700, #046aa8); text-decoration: none; padding-bottom: 6px; border-bottom: 1px solid var(--ocean-700, #046aa8); }
   .so .more i { width: 24px; height: 24px; background: var(--ocean-700, #046aa8); position: relative; }
   .so .more i::after { content: ""; position: absolute; left: 6px; top: 8px; width: 7px; height: 7px; border-top: 2px solid #fff; border-right: 2px solid #fff; transform: rotate(45deg); }
+  .so .pts li { grid-template-columns: 70px 1fr 190px; }
+  .so .ph { grid-column: 3; grid-row: 1 / 3; align-self: center; height: 128px; background-size: cover; background-repeat: no-repeat; }
+  .so .ph1 { background-image: url(../img/flow03.png); background-position: 62% 40%; }
+  .so .ph.tmp { display: flex; align-items: center; justify-content: center; background: #f6fafc; border: 2px dashed #9cc3d8; text-align: center; font-size: 13px; line-height: 1.5; color: #6a8798; }
+  .so .pts .n { grid-column: 1; grid-row: 1 / 3; } .so .pts h3, .so .pts .tx { grid-column: 2; }
 </style>
 <div class="tb">
 
@@ -910,9 +915,9 @@
     <p class="lead">ほかの歯科医院で骨が少ないと言われた方も、<br>インプラントができる場合があります。<br>まずCTで骨の状態を確認し、<br>ほかの治療法も含めてご説明します。</p>
   </div>
   <ul class="pts">
-      <li><p class="n">01</p><h3>CTで骨を立体的に確認</h3><p class="tx">骨の高さと厚み、神経や血管の位置を歯科用CTで確認し、<br>インプラントができるかを判断します。</p></li>
-      <li><p class="n">02</p><h3>骨を補う方法も検討</h3><p class="tx">骨が足りない場合でも、骨造成を組み合わせることで、<br>治療できる場合があります。</p></li>
-      <li><p class="n">03</p><h3>噛み合わせも確認</h3><p class="tx">噛み合う歯が伸びてくる「挺出」がある場合は、<br>すき間を整える治療もあわせてご説明します。</p></li>
+      <li><div class="ph ph1"></div><p class="n">01</p><h3>CTで骨を立体的に確認</h3><p class="tx">骨の高さと厚み、神経や血管の位置を<br>歯科用CTで確認し、<br>インプラントができるかを判断します。</p></li>
+      <li><div class="ph ph2 tmp"><span>骨を補う処置の<br>イメージ画像<br>（画像を差し替え）</span></div><p class="n">02</p><h3>骨を補う方法も検討</h3><p class="tx">骨が足りない場合でも、<br>骨造成を組み合わせることで、<br>治療できる場合があります。</p></li>
+      <li><div class="ph ph3 tmp"><span>噛み合わせ確認の<br>イメージ画像<br>（画像を差し替え）</span></div><p class="n">03</p><h3>噛み合わせも確認</h3><p class="tx">噛み合う歯が伸びてくる<br>「挺出」がある場合は、<br>すき間を整える治療も<br>あわせてご説明します。</p></li>
   </ul>
   <p class="note">※骨の量や全身の状態によっては、骨造成をしてもインプラントが難しいことがあります。<br>その場合は、ブリッジや入れ歯などほかの方法をご提案します。</p>
   <a class="more" href="bone.html">骨造成・難症例を詳しく見る<i></i></a>
